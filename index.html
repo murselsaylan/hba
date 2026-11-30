@@ -1,39 +1,103 @@
 <!doctype html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>HBA Test – Hamam Böceği Kurye Oyunu</title>
-<meta name="description" content="HBA kapalı testine katıl: Android ve iPhone için 2 dakikada indir.">
+<title>Not a Studio – Tek Kişilik Oyun Stüdyosu</title>
+<meta name="description" content="Not a Studio: tek başına oyun yapan bağımsız stüdyo. HBA, HOLO ve LIMORA.">
+<meta property="og:title" content="Not a Studio"><meta property="og:description" content="Stüdyo değil ama oyun yapıyor. HBA, HOLO, LIMORA."><meta property="og:image" content="img/hba.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fff6e6;--ink:#1d1a16;--acc:#e8641c;--card:#fff;--line:#eadfcb;--mut:#6b6257;--ok:#1f9d55}
-@media (prefers-color-scheme:dark){:root{--bg:#17140f;--ink:#f5efe4;--card:#221d16;--line:#3a3127;--mut:#b3a796}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 system-ui,-apple-system,sans-serif}
-main{max-width:480px;margin:0 auto;padding:22px 16px 48px}
-.logo{font-size:44px;text-align:center}h1{font-size:26px;margin:4px 0;text-align:center}
-p.s{color:var(--mut);margin:0 0 18px;text-align:center}
-.tab{display:flex;gap:8px;margin-bottom:14px}.tab button{flex:1;padding:14px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-size:17px;font-weight:800}
-.tab button.on{border-color:var(--acc);color:var(--acc)}
-.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:10px;display:flex;gap:12px}
-.n{flex:none;width:32px;height:32px;border-radius:50%;background:var(--acc);color:#fff;font-weight:800;display:grid;place-items:center}
-.step b{display:block;margin-bottom:8px}
-a.btn{display:block;text-align:center;background:var(--acc);color:#fff;text-decoration:none;font-weight:800;padding:14px;border-radius:12px}
-.note{font-size:14px;color:var(--mut);margin-top:6px}[hidden]{display:none}
-.foot{font-size:14px;color:var(--mut);text-align:center;margin-top:16px}
-</style></head><body><main>
-<div class="logo">🪳🛵</div>
-<h1>HBA'yı ücretsiz test et</h1>
-<p class="s">Hamam Böceği Kurye Oyunu kapalı testte. 2 dakika sürer.</p>
-<div class="tab"><button id="ta" class="on">Android</button><button id="ti">iPhone / iPad</button></div>
-<section id="android">
-<div class="step"><div class="n">1</div><div><b>Test grubuna katıl</b><a class="btn" href="https://groups.google.com/g/hba-testciler">Gruba katıl</a><div class="note">Telefondaki Google hesabınla "Gruba katıl"a bas, sonra bu sayfaya geri dön.</div></div></div>
-<div class="step"><div class="n">2</div><div><b>Testçi ol</b><a class="btn" href="https://play.google.com/apps/testing/com.fitifiti.hamambocegi">Testçi ol</a><div class="note">Açılan sayfada "Testçi ol"a bas.</div></div></div>
-<div class="step"><div class="n">3</div><div><b>Oyunu indir</b><a class="btn" href="https://play.google.com/store/apps/details?id=com.fitifiti.hamambocegi">Play Store'da aç</a><div class="note">"Uygulama bulunamadı" derse 5–10 dk bekleyip tekrar dene.</div></div></div>
-</section>
-<section id="ios" hidden>
-<div class="step"><div class="n">1</div><div><b>TestFlight'ı indir</b><a class="btn" href="https://apps.apple.com/app/testflight/id899247664">App Store'da TestFlight</a></div></div>
-<div class="step"><div class="n">2</div><div><b>HBA'yı al</b><a class="btn" href="https://testflight.apple.com/join/rfy2Jyf7">TestFlight'ta HBA'yı aç</a><div class="note">"Kabul et" → "Yükle". Link açılmazsa Apple onayı bitmemiştir, birkaç saat sonra tekrar dene.</div></div></div>
-</section>
-<p class="foot">Sorun mu var? Instagram'dan <b>@notastudiotr</b>'a yaz. Lütfen 14 gün silme 🙏</p>
-</main><script>
-var a=document.getElementById('android'),i=document.getElementById('ios'),ta=document.getElementById('ta'),ti=document.getElementById('ti');
-function s(x){a.hidden=x;i.hidden=!x;ta.classList.toggle('on',!x);ti.classList.toggle('on',x)}
-ta.onclick=function(){s(false)};ti.onclick=function(){s(true)};if(/iPhone|iPad|iPod/.test(navigator.userAgent))s(true);
-</script></body></html>
+:root{--bg:#fff4e0;--ink:#151210;--mut:#5d544a;--card:#fffdf8;--hba:#ff6a1a;--holo:#19c6dc;--lim:#9b87f5;--y:#ffcf3f}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15120f;--ink:#fbf3e6;--mut:#b9ad9e;--card:#211c17}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Bricolage Grotesque",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.b{border:3px solid var(--ink);border-radius:22px;box-shadow:6px 6px 0 var(--ink)}
+nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.mark{font-weight:800;font-size:22px;letter-spacing:-.02em;text-decoration:none}
+.mark s{text-decoration-thickness:3px;text-decoration-color:var(--hba)}
+.ig{font-weight:800;text-decoration:none;padding:8px 14px;background:var(--y);color:#151210}
+.ig.b{border-radius:99px;box-shadow:3px 3px 0 var(--ink)}
+.ribbon{display:flex;align-items:center;gap:12px;justify-content:center;background:var(--hba);color:#fff;text-decoration:none;font-weight:800;font-size:18px;padding:14px 18px;margin-top:4px;transition:transform .15s}
+.ribbon:hover{transform:translate(-2px,-2px)}
+.ribbon .pill{background:#fff;color:var(--hba);border-radius:99px;padding:2px 10px;font-size:14px}
+header{padding:56px 0 30px;position:relative}
+header h1{font-size:clamp(42px,9vw,96px);line-height:.95;margin:0 0 18px;letter-spacing:-.04em;font-weight:800}
+header h1 em{font-style:normal;background:var(--y);color:#151210;padding:0 .12em;border-radius:.15em;display:inline-block;transform:rotate(-2deg)}
+header p{color:var(--mut);max-width:640px;margin:0;font-size:20px}
+.roach{position:absolute;right:4%;top:40px;font-size:64px;animation:run 6s ease-in-out infinite}
+@keyframes run{0%,100%{transform:translateX(0) rotate(-8deg)}50%{transform:translateX(-40px) rotate(6deg)}}
+@media (prefers-reduced-motion:reduce){.roach{animation:none}}
+h2{font-size:clamp(28px,5vw,44px);letter-spacing:-.03em;margin:56px 0 18px;line-height:1}
+.games{display:grid;gap:26px}
+.g{display:grid;grid-template-columns:1.25fr 1fr;background:var(--card);overflow:hidden}
+.g .pic{position:relative;border-right:3px solid var(--ink);background:var(--c)}
+.g img{width:100%;height:100%;object-fit:cover;display:block;min-height:240px;max-height:360px}
+.g .t{padding:24px;display:flex;flex-direction:column;gap:10px}
+.g h3{margin:0;font-size:40px;letter-spacing:-.03em;line-height:1}
+.g .sub{font-weight:800;color:var(--c)}
+.tag{position:absolute;left:14px;top:14px;font-size:14px;font-weight:800;padding:5px 12px;border-radius:99px;background:var(--card);border:2px solid var(--ink)}
+.g p{margin:0;color:var(--mut)}
+.feat{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}
+.feat span{font-size:14px;font-weight:700;border:2px solid var(--ink);border-radius:99px;padding:2px 10px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:8px}
+.btn{display:inline-block;text-decoration:none;font-weight:800;padding:12px 18px;border-radius:14px;background:var(--c);color:#151210;border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}
+.btn.o{background:var(--card);color:var(--ink)}
+.hba{--c:var(--hba)}.hba .btn:not(.o){color:#fff}
+.holo{--c:var(--holo)}.lim{--c:var(--lim)}
+.g:nth-child(even){grid-template-columns:1fr 1.25fr}.g:nth-child(even) .pic{order:2;border-right:0;border-left:3px solid var(--ink)}
+.about{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.about div{background:var(--card);padding:22px}
+.about i{font-style:normal;font-size:34px}
+.about b{display:block;font-size:21px;margin:6px 0 4px}.about span{color:var(--mut)}
+.idea{margin:56px 0 0;background:var(--y);color:#151210;padding:32px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+.idea h2{margin:0 0 6px}.idea p{margin:0;font-size:18px}
+.idea .btn{--c:#151210;color:#fff;background:#151210;box-shadow:3px 3px 0 #fff}
+footer{color:var(--mut);font-size:15px;padding:40px 0 48px;text-align:center}
+@media (max-width:760px){.g,.g:nth-child(even){grid-template-columns:1fr}.g .pic,.g:nth-child(even) .pic{order:0;border:0;border-bottom:3px solid var(--ink)}.g img{max-height:240px}.about{grid-template-columns:1fr}.idea{grid-template-columns:1fr}header{padding:34px 0 10px}.roach{font-size:40px;top:6px}.b{box-shadow:4px 4px 0 var(--ink)}}
+</style></head><body>
+<div class="wrap">
+<nav><a class="mark" href="./">Not a <s>Studio</s></a><a class="ig b" href="https://instagram.com/notastudiotr">📸 @notastudiotr</a></nav>
+<a class="ribbon b" href="test.html"><span>🪳🛵 HBA kapalı testine katıl</span><span class="pill">ücretsiz · 2 dk</span></a>
+
+<header>
+<div class="roach" aria-hidden="true">🪳</div>
+<h1>Stüdyo değil,<br>ama <em>oyun yapıyor.</em></h1>
+<p>Not a Studio tek kişi. Fikri bulan, kodu yazan, videoyu kurgulayan, gece 3'te bug kovalayan aynı adam. Oyunlar senin yorumlarınla büyüyor.</p>
+</header>
+
+<h2>Oyunlar</h2>
+<div class="games">
+<article class="g hba b"><div class="pic"><img src="img/hba.jpg" alt="HBA: motorlu hamam böceği kurye" loading="lazy"><span class="tag">🧪 Kapalı test</span></div>
+<div class="t"><h3>HBA</h3><div class="sub">Hamam Böceği Kurye</div>
+<p>Motoruna atla, siparişi kap, mahalleyi birbirine kat. Terlik fırlatan teyzeler, peşine düşen polis, ortasına daldığın düğünler. Paket bir şekilde teslim edilecek.</p>
+<div class="feat"><span>Açık dünya</span><span>Absürt olaylar</span><span>İç kamera</span></div>
+<div class="btns"><a class="btn" href="test.html">Teste katıl</a></div></div></article>
+
+<article class="g holo b"><div class="pic"><img src="img/holo.jpg" alt="HOLO: iki küre, tek nabız" loading="lazy"><span class="tag">✅ Yayında</span></div>
+<div class="t"><h3>HOLO</h3><div class="sub">İki küre, tek nabız</div>
+<p>Tek dokunuş, iki küre, sıfır tolerans. Ritmi yakala, duvarlardan sıyrıl, bölüm bölüm hızlan. "Bir tane daha" deyip saati unutturan refleks oyunu.</p>
+<div class="feat"><span>Yüzlerce bölüm</span><span>Skor tablosu</span><span>Tek parmak</span></div>
+<div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.hologame.holo">Google Play</a><a class="btn o" href="https://apps.apple.com/app/id6819440077">App Store</a></div></div></article>
+
+<article class="g lim b"><div class="pic"><img src="img/limora.jpg" alt="LIMORA: birbirine bağlı küp odalar" loading="lazy"><span class="tag">🛠️ Geliştiriliyor</span></div>
+<div class="t"><h3>LIMORA</h3><div class="sub">Find Out</div>
+<p>Her oyuncunun kendi küp odası var ve hepsi birbirine bağlı. Odanı düzenle, duvarlarına çiz, bir origami sakla. Başkalarının sakladıklarını bulmak sana kalmış.</p>
+<div class="feat"><span>Ortak dünya</span><span>Çizim</span><span>Keşif</span></div>
+<div class="btns"><a class="btn o" href="https://instagram.com/notastudiotr">Çıkınca haber ver</a></div></div></article>
+</div>
+
+<h2>Nasıl çalışıyoruz?</h2>
+<div class="about">
+<div class="b"><i>🧍</i><b>Tek kişi, tam ekip</b><span>Tasarım, kod, ses, video. Hepsi aynı masada, aynı çay bardağıyla.</span></div>
+<div class="b"><i>💬</i><b>Sen söylersin, girer</b><span>Testçilerin istediği iç kamera oyuna girdi bile. Sıradaki fikir seninki olabilir.</span></div>
+<div class="b"><i>📱</i><b>Telefonda, kısa, eğlenceli</b><span>Otobüste açarsın, durağı kaçırırsın. Hedefimiz bu.</span></div>
+</div>
+
+<section class="idea b"><div><h2>Aklında bir fikir mi var?</h2><p>Instagram'da yorum ya da DM bırak. Okuyoruz, beğenileni yapıyoruz.</p></div>
+<a class="btn" href="https://instagram.com/notastudiotr">Fikrini yaz →</a></section>
+
+<footer>© 2026 Not a Studio · Türkiye'den, tek kişiyle, çok çayla yapıldı.</footer>
+</div>
+</body></html>
