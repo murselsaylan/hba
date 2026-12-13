@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HBA Test – Hamam Böceği Kurye Oyunu</title>
+<meta name="description" content="HBA kapalı testine katıl: Android ve iPhone için 2 dakikada indir.">
+<style>
+:root{--bg:#fff6e6;--ink:#1d1a16;--acc:#e8641c;--card:#fff;--line:#eadfcb;--mut:#6b6257;--ok:#1f9d55}
+@media (prefers-color-scheme:dark){:root{--bg:#17140f;--ink:#f5efe4;--card:#221d16;--line:#3a3127;--mut:#b3a796}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 system-ui,-apple-system,sans-serif}
+main{max-width:480px;margin:0 auto;padding:22px 16px 48px}
+.logo{font-size:44px;text-align:center}h1{font-size:26px;margin:4px 0;text-align:center}
+p.s{color:var(--mut);margin:0 0 18px;text-align:center}
+.tab{display:flex;gap:8px;margin-bottom:14px}.tab button{flex:1;padding:14px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-size:17px;font-weight:800}
+.tab button.on{border-color:var(--acc);color:var(--acc)}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:10px;display:flex;gap:12px}
+.n{flex:none;width:32px;height:32px;border-radius:50%;background:var(--acc);color:#fff;font-weight:800;display:grid;place-items:center}
+.step b{display:block;margin-bottom:8px}
+a.btn{display:block;text-align:center;background:var(--acc);color:#fff;text-decoration:none;font-weight:800;padding:14px;border-radius:12px}
+.note{font-size:14px;color:var(--mut);margin-top:6px}[hidden]{display:none}
+.foot{font-size:14px;color:var(--mut);text-align:center;margin-top:16px}
+</style></head><body><main>
+<div class="logo">🪳🛵</div>
+<h1>HBA'yı ücretsiz test et</h1>
+<p class="s">Hamam Böceği Kurye Oyunu kapalı testte. 2 dakika sürer.</p>
+<div class="tab"><button id="ta" class="on">Android</button><button id="ti">iPhone / iPad</button></div>
+<section id="android">
+<div class="step"><div class="n">1</div><div><b>Test grubuna katıl</b><a class="btn" href="https://groups.google.com/g/hba-testciler">Gruba katıl</a><div class="note">Telefondaki Google hesabınla "Gruba katıl"a bas, sonra bu sayfaya geri dön.</div></div></div>
+<div class="step"><div class="n">2</div><div><b>Testçi ol</b><a class="btn" href="https://play.google.com/apps/testing/com.fitifiti.hamambocegi">Testçi ol</a><div class="note">Açılan sayfada "Testçi ol"a bas.</div></div></div>
+<div class="step"><div class="n">3</div><div><b>Oyunu indir</b><a class="btn" href="https://play.google.com/store/apps/details?id=com.fitifiti.hamambocegi">Play Store'da aç</a><div class="note">"Uygulama bulunamadı" derse 5–10 dk bekleyip tekrar dene.</div></div></div>
+</section>
+<section id="ios" hidden>
+<div class="step"><div class="n">1</div><div><b>TestFlight'ı indir</b><a class="btn" href="https://apps.apple.com/app/testflight/id899247664">App Store'da TestFlight</a></div></div>
+<div class="step"><div class="n">2</div><div><b>HBA'yı al</b><a class="btn" href="https://testflight.apple.com/join/rfy2Jyf7">TestFlight'ta HBA'yı aç</a><div class="note">"Kabul et" → "Yükle". Link açılmazsa Apple onayı bitmemiştir, birkaç saat sonra tekrar dene.</div></div></div>
+</section>
+<p class="foot"><a href="./" style="color:inherit">← Not a Studio ana sayfa</a><br>Sorun mu var? Instagram'dan <b>@notastudiotr</b>'a yaz. Lütfen 14 gün silme 🙏</p>
+</main><script>
+var a=document.getElementById('android'),i=document.getElementById('ios'),ta=document.getElementById('ta'),ti=document.getElementById('ti');
+function s(x){a.hidden=x;i.hidden=!x;ta.classList.toggle('on',!x);ti.classList.toggle('on',x)}
+ta.onclick=function(){s(false)};ti.onclick=function(){s(true)};if(/iPhone|iPad|iPod/.test(navigator.userAgent))s(true);
+</script></body></html>
