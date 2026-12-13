@@ -1,0 +1,15 @@
+{
+  "source": "HBA project owned authored mesh parts and seated pose dimensions from CockroachBuilder/BikeVisual",
+  "adaptation": "Web showroom assembly, not a full untouched Unity prefab export",
+  "assets": [
+    "CourierHeadShell.fbx",
+    "CourierFuelTank.fbx",
+    "CourierCoat.obj",
+    "RetroTire.fbx",
+    "Fender.fbx",
+    "Seat.fbx",
+    "Boot.fbx"
+  ],
+  "polygons": 11802,
+  "bytes": 719968
+}

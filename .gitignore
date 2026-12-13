@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-pages/
+.env*
+!.env.example
+.supabase/
+supabase/.temp/
+test-results/

@@ -1,0 +1,99 @@
+{
+  "type": "HBA web neighborhood adaptation; not a literal full game-map export",
+  "sources": [
+    "ProductionSlice/CornerShopFacade.fbx",
+    "Props/Roads/light-curved.fbx",
+    "Props/Roads/road-sign-stop.fbx",
+    "Props/Roads/dumpster.fbx",
+    "Props/Roads/construction-cone.fbx",
+    "Vehicles/taxi.fbx",
+    "Vehicles/delivery.fbx",
+    "Vehicles/sedan.fbx"
+  ],
+  "bytes": 769892,
+  "buildings": [
+    {
+      "x": -7.8,
+      "z": -24,
+      "height": 8.2
+    },
+    {
+      "x": -8.05,
+      "z": -17,
+      "height": 10.7
+    },
+    {
+      "x": -7.8,
+      "z": -10,
+      "height": 13.2
+    },
+    {
+      "x": -8.05,
+      "z": 10,
+      "height": 8.2
+    },
+    {
+      "x": -7.8,
+      "z": 17,
+      "height": 10.7
+    },
+    {
+      "x": -8.05,
+      "z": 24,
+      "height": 13.2
+    },
+    {
+      "x": 7.8,
+      "z": -24,
+      "height": 10.7
+    },
+    {
+      "x": 8.05,
+      "z": -17,
+      "height": 13.2
+    },
+    {
+      "x": 7.8,
+      "z": -10,
+      "height": 8.2
+    },
+    {
+      "x": 8.05,
+      "z": 10,
+      "height": 10.7
+    },
+    {
+      "x": 7.8,
+      "z": 17,
+      "height": 13.2
+    },
+    {
+      "x": 8.05,
+      "z": 24,
+      "height": 8.2
+    }
+  ],
+  "vehicles": [
+    {
+      "file": "Vehicles/taxi.fbx",
+      "ground_y": 0.02,
+      "expected_ground_y": 0.02,
+      "target_length": 4.2,
+      "lane_x": -2
+    },
+    {
+      "file": "Vehicles/delivery.fbx",
+      "ground_y": 0.02,
+      "expected_ground_y": 0.02,
+      "target_length": 4.8,
+      "lane_x": 2
+    },
+    {
+      "file": "Vehicles/sedan.fbx",
+      "ground_y": 0.02,
+      "expected_ground_y": 0.02,
+      "target_length": 4.2,
+      "lane_x": -2
+    }
+  ]
+}
