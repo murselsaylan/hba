@@ -6,3 +6,4 @@ dist-pages/
 .supabase/
 supabase/.temp/
 test-results/
+dist-publish/

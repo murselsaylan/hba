@@ -46,7 +46,9 @@ Test raporu `verification/REPORT.md`. Fiziksel iPhone ve gerçek Instagram uygul
 
 ## GitHub Pages
 
-`.github/workflows/pages.yml` PR’da doğrular ve statik build üretir; deploy yalnız elle `workflow_dispatch` ile başlatılır. GitHub Pages kaynağı GitHub Actions seçilmelidir. Yayın çıktısı `dist-pages/` dizinidir. Repo variables, API anahtarları veya başka sunucu gerekmez. Vite göreli asset yolları ve hash rotaları `/hba/` altında çalışır. Yayın workflow_dispatch ile başlatılır; üretim adresi https://murselsaylan.github.io/hba/.
+Üretim adresi: https://murselsaylan.github.io/hba/.
+
+Pages, `gh-pages` dalının kökünden yalnız derlenmiş statik dosyaları yayınlar. Kaynak kod `main` dalındadır. Temiz yayın çıktısı `npm run build -- --outDir dist-publish` ile üretilir; `.nojekyll` eklenerek `gh-pages` dalına aktarılır. Vite göreli asset yolları ve hash rotaları `/hba/` altında çalışır. GitHub Actions workflow'u alternatif olarak depoda kalır; hesap faturalandırma kilidi nedeniyle bu yayında kullanılamadı. Repo variables, API anahtarları veya başka sunucu gerekmez.
 
 ## Altyapı
 
