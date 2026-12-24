@@ -2523,3 +2523,26 @@ body.animated-site {
     gap: 8px;
   }
 }
+
+.secret-card .secret-mark {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-size: clamp(72px, 12vw, 130px);
+  font-weight: 800;
+  line-height: 1;
+  opacity: 0.85;
+  pointer-events: none;
+}
+@media (min-width: 1051px) {
+  .all-games {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (min-width: 761px) and (max-width: 1050px) {
+  .all-games {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
